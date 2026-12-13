@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>How to hide email addresses when screen sharing in Google Meet | Nixel</title>
+  <meta name="description" content="Share a Chrome tab in Google Meet without showing customer or colleague email addresses. Prepare the tab, cover emails on the page and check what the call sees." />
+  <link rel="canonical" href="https://nixel.org/guides/hide-email-google-meet-screen-share/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Nixel" />
+  <meta property="og:title" content="How to hide email addresses when screen sharing in Google Meet" />
+  <meta property="og:description" content="Share a Chrome tab in Google Meet without showing customer or colleague email addresses. Prepare the tab, cover emails on the page and check what the call sees." />
+  <meta property="og:url" content="https://nixel.org/guides/hide-email-google-meet-screen-share/" />
+  <meta property="og:image" content="https://nixel.org/assets/nixel-before-after.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to hide email addresses when screen sharing in Google Meet", "description": "Share a Chrome tab in Google Meet without showing customer or colleague email addresses. Prepare the tab, cover emails on the page and check what the call sees.", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "SD Software LLC", "url": "https://nixel.org/"}, "publisher": {"@type": "Organization", "name": "SD Software LLC", "url": "https://nixel.org/"}, "mainEntityOfPage": "https://nixel.org/guides/hide-email-google-meet-screen-share/", "image": "https://nixel.org/assets/nixel-before-after.png"}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="site-header"><a class="brand" href="/" aria-label="Nixel home"><img src="/assets/favicon.svg" alt="" width="36" height="36" /><b>Nixel</b></a><nav aria-label="Main navigation"><a href="/guides/">Guides</a><a href="/pro">Pricing</a><a href="/privacy">Privacy</a></nav></header>
+    <main id="main" class="article">
+      <p class="eyebrow">Google Meet</p>
+      <h1>How to hide email addresses when screen sharing in Google Meet</h1>
+      <p class="byline">By SD Software, makers of Nixel · 13 December 2026</p>
+      <p class="lede">Share one Chrome tab rather than your whole screen, cover the email addresses on that tab before you present, and glance at the preview Meet shows you. Nixel finds and covers email addresses on Chrome pages, so you don't have to remember where each one sits.</p>
+      <figure class="article-figure"><a href="/assets/nixel-before-after.png" target="_blank" rel="noopener"><img src="/assets/nixel-before-after.png" width="1280" height="800" alt="Before and after: Nixel covers fictional email addresses, API keys and private IPs on a sample dashboard" fetchpriority="high" /></a><figcaption>Our sample dashboard before and after Nixel. All data is fictional. <a href="/assets/nixel-before-after.png" target="_blank" rel="noopener">Open the image at full size</a>.</figcaption></figure>
+      <h2>Why email addresses leak on calls</h2>
+      <p>Email addresses are everywhere in the tools people present: a CRM record, a support ticket, a user table in an admin panel, the "shared with" list on a document, a billing page. You open the page to explain a feature, and a customer's address is sitting two lines below it.</p>
+      <p>On a call it is easy to miss, because you are looking at the part of the page you are talking about. Everyone else is looking at everything.</p>
+      <h2>Share a tab, not your entire screen</h2>
+      <p>When you present from Google Meet in Chrome, Chrome asks what to share: a tab, a window or your entire screen. Pick the tab. The call then sees that one page and nothing else: not your inbox in the next tab, not a chat notification, not the desktop behind the browser.</p>
+      <p>Before the call, open the tab you plan to present and leave your inbox and chat apps in other tabs or windows. If you need to show more than one page, put them in one tab and move between them there, or share each tab separately.</p>
+      <h2>Cover the email addresses on that tab</h2>
+      <p>We make Nixel, a Chrome extension that detects email addresses and other sensitive text on the page and covers it locally. This is the workflow we use before presenting:</p>
+      <ol>
+        <li><b>Open the page you will present.</b> Install Nixel from the <a href="https://chromewebstore.google.com/detail/nixel/mhdpmmbcnoakhpaemgpnomjpgklbdapk">Chrome Web Store</a>, then open the tab you plan to share before the call starts.</li>
+        <li><b>Check that email detection is on.</b> Open the Nixel popup and look at what it found. Email addresses are covered by default. Turn off any category you need to keep visible for the discussion.</li>
+        <li><b>Pick an opaque mask.</b> Nixel offers blur, pixels, solid bars and labels. The default, a label, replaces the address with a chip that reads EMAIL. It hides the value completely and still tells the call what is there. Blur can hint at the length and shape of an address.</li>
+        <li><b>Visit what you will click on.</b> Open the record, the menu or the expanded row you plan to show. Nixel covers content that appears after the page loads, but it is better to see the masks in place before an audience does.</li>
+        <li><b>Present the tab from Meet.</b> Choose the tab in Chrome's picker and check Meet's preview of your shared screen before you start talking.</li>
+      </ol>
+      <div class="callout"><p><b>Don't press a mask while you are presenting.</b> Pressing a mask lifts it for a moment so you can read the value. On a shared tab the call sees it too. Check what is underneath before the call, not during it.</p></div>
+      <p>You can see Nixel covering values and switching mask styles in our <a href="/#demo">35-second demo</a>. Email detection uses patterns and doesn't need the optional language model. That model adds names, addresses and organisations, which helps when a customer record shows a full name next to the email.</p>
+      <h2>What Nixel does not cover on a call</h2>
+      <p>Nixel works on the text of Chrome pages. It does not reach Meet's own window, other apps, browser menus or your desktop. That is one more reason to share a tab: everything the call can see is a page Nixel has already checked.</p>
+      <p>It also doesn't read text inside images or video. A screenshot pasted into a document, or a scanned invoice, can still show an address. If something on the page is an image, check it yourself.</p>
+      <h2>If you have to share your whole screen</h2>
+      <p>Sometimes you need to switch between a browser and a desktop app. Then close or hide your inbox, mute notifications for the length of the call, and keep the browser on the prepared tab. Nixel still covers the Chrome page, but nothing outside it.</p>
+      <h2>Recording the call?</h2>
+      <p>If the meeting is recorded, whatever the call saw is in the file. Follow the same steps, then watch the recording before you send it on. Our guide to <a href="/guides/hide-api-keys-screen-recording/">recording a browser demo</a> has a checklist for that, and the <a href="/guides/redact-personal-data-screenshots/">screenshot guide</a> covers the still images people often send after a call.</p>
+      <h2>A quick check before you present</h2>
+      <ul class="checklist"><li>You are sharing one Chrome tab, not your entire screen.</li><li>Inbox, chat and other tabs with personal data are out of the shared view.</li><li>Nixel shows the email addresses on the page as covered, with an opaque style.</li><li>You opened the screens you will click through and saw them masked.</li><li>You checked Meet's preview before you started talking.</li></ul>
+      <div class="article-install"><p>Try Nixel on the pages you actually present. The trial lasts 7 days and needs no payment card. After that, a licence is <a href="/pro">$29 a year for 3 installs</a>.</p><a class="cta" href="https://chromewebstore.google.com/detail/nixel/mhdpmmbcnoakhpaemgpnomjpgklbdapk">Try Nixel for Chrome <span aria-hidden="true">↗</span></a></div>
+      <aside class="related-guides" aria-labelledby="related-title"><h2 id="related-title">Related guides</h2><ul><li><a href="/guides/hide-sensitive-data-screen-sharing/">How to hide sensitive data before screen sharing</a></li><li><a href="/guides/hide-api-keys-screen-recording/">How to hide API keys before recording a browser demo</a></li><li><a href="/guides/redact-personal-data-screenshots/">How to redact personal data in Chrome screenshots</a></li></ul><p><a href="/guides/">Browse all Nixel guides</a></p></aside>
+    </main>
+    <footer><p>Nixel is made by <a href="https://sdsoftware.io/">SD Software LLC</a>, Armenia.</p><nav aria-label="Footer navigation"><a href="/">Home</a><a href="/guides/">Guides</a><a href="/pro">Pricing</a><a href="/privacy">Privacy</a><a href="mailto:support@nixel.org">Contact</a></nav></footer>
+  </div>
+</body>
+</html>
